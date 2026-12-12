@@ -173,6 +173,10 @@ main {
   border-bottom: 1px solid var(--border);
 }
 
+.photo figcaption a {
+  font-size: inherit;
+}
+
 .card h2 {
   margin: 0;
   font-size: 1.2rem;

@@ -14,7 +14,10 @@
       "desc": "조선의 법궁, 정문은 광화문",
       "kind": "궁궐",
       "indoor": false,
-      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=443caffd-74a6-4713-ba02-4b5520ef7e62"
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=443caffd-74a6-4713-ba02-4b5520ef7e62",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Gyeongbokgung%28palace%29_Geunjeongjeon%28hall%29.jpg/960px-Gyeongbokgung%28palace%29_Geunjeongjeon%28hall%29.jpg",
+      "image_credit": "Brady Bellini · CC0",
+      "image_credit_url": "https://commons.wikimedia.org/wiki/File:Gyeongbokgung(palace)_Geunjeongjeon(hall).jpg"
     },
     {
       "region": "서울",
@@ -22,7 +25,10 @@
       "desc": "유네스코 세계유산에 오른 궁궐",
       "kind": "궁궐",
       "indoor": false,
-      "source": "https://www.heritage.go.kr/heri/html/HtmlPage.do?pg=%2Fpalaces%2FpalacesCdgInfo.jsp"
+      "source": "https://www.heritage.go.kr/heri/html/HtmlPage.do?pg=%2Fpalaces%2FpalacesCdgInfo.jsp",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Seoul%2C_Jongno_District%2C_Changdeokgung_Palace_%28Injeongjeon%29.jpg/960px-Seoul%2C_Jongno_District%2C_Changdeokgung_Palace_%28Injeongjeon%29.jpg",
+      "image_credit": "Dr. Thomas Liptak · CC BY-SA 4.0",
+      "image_credit_url": "https://commons.wikimedia.org/wiki/File:Seoul,_Jongno_District,_Changdeokgung_Palace_(Injeongjeon).jpg"
     },
     {
       "region": "서울",
@@ -30,7 +36,10 @@
       "desc": "경복궁과 창덕궁 사이의 한옥 동네",
       "kind": "마을",
       "indoor": false,
-      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=8d9eae22-bfca-4126-b761-cab190c69ad7"
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=8d9eae22-bfca-4126-b761-cab190c69ad7",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Bukchon_Hanok_Village_03.jpg/960px-Bukchon_Hanok_Village_03.jpg",
+      "image_credit": "Bgag · CC0",
+      "image_credit_url": "https://commons.wikimedia.org/wiki/File:Bukchon_Hanok_Village_03.jpg"
     },
     {
       "region": "서울",
@@ -38,7 +47,10 @@
       "desc": "정상의 서울타워에서 시내를 조망",
       "kind": "산",
       "indoor": false,
-      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=4c181f9a-925f-4ebb-8b10-0afa674645ad"
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=4c181f9a-925f-4ebb-8b10-0afa674645ad",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/N-Seoul-Tower_and_Namsan_Park_%2826876783888%29.jpg/960px-N-Seoul-Tower_and_Namsan_Park_%2826876783888%29.jpg",
+      "image_credit": "FLASHPACKER TRAVELGUIDE · CC BY-SA 2.0",
+      "image_credit_url": "https://commons.wikimedia.org/wiki/File:N-Seoul-Tower_and_Namsan_Park_(26876783888).jpg"
     },
     {
       "region": "서울",
@@ -46,7 +58,10 @@
       "desc": "선사부터 현대까지 담은 대표 박물관",
       "kind": "박물관",
       "indoor": true,
-      "source": "https://www.museum.go.kr/MUSEUM/contents/M0101000000.do"
+      "source": "https://www.museum.go.kr/MUSEUM/contents/M0101000000.do",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Front_view_of_national_museum_of_korea.jpg/960px-Front_view_of_national_museum_of_korea.jpg",
+      "image_credit": "Jinah78 · CC BY-SA 3.0",
+      "image_credit_url": "https://commons.wikimedia.org/wiki/File:Front_view_of_national_museum_of_korea.jpg"
     },
     {
       "region": "서울",
@@ -54,7 +69,10 @@
       "desc": "도심 속에 자리한 국립공원 명산",
       "kind": "산",
       "indoor": false,
-      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=a4fe25a7-d634-43b6-832a-81836064e450"
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=a4fe25a7-d634-43b6-832a-81836064e450",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Baegundae_Terrace_of_Bukhansan_in_Spring_in_Korea.jpg/960px-Baegundae_Terrace_of_Bukhansan_in_Spring_in_Korea.jpg",
+      "image_credit": "Jo Hanshin · CC0",
+      "image_credit_url": "https://commons.wikimedia.org/wiki/File:Baegundae_Terrace_of_Bukhansan_in_Spring_in_Korea.jpg"
     },
     {
       "region": "부산",
