@@ -30,6 +30,8 @@ body {
   margin: 0 0 8px;
   font-size: 1.05rem;
   opacity: 0.92;
+  text-wrap: balance;
+  word-break: keep-all;
 }
 
 h1 {
