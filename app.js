@@ -40,11 +40,13 @@
     img.loading = 'lazy';
     img.decoding = 'async';
     img.addEventListener('error', function () {
-      // 사진이 열리지 않으면 임시 그림으로 바꾸고, 그 그림마저 안 열리면 사진 칸을 없앤다
+      // 사진이 열리지 않으면 임시 그림으로 바꾸고(출처 표기는 없앰), 그 그림마저 안 열리면 사진 칸을 없앤다
       if (img.getAttribute('src') !== PLACEHOLDER) {
         img.src = PLACEHOLDER;
         img.alt = place.name + ' 사진 준비 중';
         figure.classList.add('photo-missing');
+        const credit = figure.querySelector('figcaption');
+        if (credit !== null) credit.remove();
       } else {
         figure.remove();
       }
@@ -54,7 +56,18 @@
 
     if (typeof place.image_credit === 'string' && place.image_credit.trim() !== '') {
       const caption = document.createElement('figcaption');
-      caption.textContent = '사진: ' + place.image_credit.trim();
+      const creditText = '사진: ' + place.image_credit.trim();
+      if (typeof place.image_credit_url === 'string' && isHttpUrl(place.image_credit_url)) {
+        // 출처 글자를 원본 페이지(작가·라이선스가 적힌 곳) 링크로 건다
+        const link = document.createElement('a');
+        link.href = place.image_credit_url;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = creditText + ' ↗';
+        caption.append(link);
+      } else {
+        caption.textContent = creditText;
+      }
       figure.append(caption);
     }
     return figure;
