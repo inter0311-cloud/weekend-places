@@ -78,6 +78,50 @@ main {
   outline-offset: 2px;
 }
 
+.filters {
+  display: flex;
+  justify-content: center;
+  margin-top: 14px;
+}
+
+.indoor-toggle {
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 8px 18px;
+  border: 2px dashed var(--blue);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--blue-dark);
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.indoor-toggle:hover { background: var(--blue-light); }
+
+.indoor-toggle[aria-pressed="true"] {
+  background: var(--blue-dark);
+  border-style: solid;
+  border-color: var(--blue-dark);
+  color: #fff;
+}
+
+.indoor-toggle:focus-visible {
+  outline: 3px solid var(--blue-dark);
+  outline-offset: 2px;
+}
+
+.badges {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.indoor-tag {
+  background: var(--blue);
+  color: #fff;
+}
+
 .status {
   text-align: center;
   color: var(--muted);

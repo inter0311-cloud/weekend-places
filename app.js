@@ -2,7 +2,11 @@
   const regionsEl = document.getElementById('regions');
   const statusEl = document.getElementById('status');
   const cardsEl = document.getElementById('cards');
+  const indoorBtn = document.getElementById('indoor-toggle');
+
   let data = { regions: [], places: [] };
+  let selectedRegion = null;
+  let indoorOnly = false;
 
   function isHttpUrl(url) {
     try {
@@ -20,15 +24,26 @@
     const title = document.createElement('h2');
     title.textContent = place.name;
 
+    const badges = document.createElement('div');
+    badges.className = 'badges';
+
     const kind = document.createElement('span');
     kind.className = 'kind';
     kind.textContent = place.kind;
+    badges.append(kind);
+
+    if (place.indoor === true) {
+      const tag = document.createElement('span');
+      tag.className = 'kind indoor-tag';
+      tag.textContent = '실내';
+      badges.append(tag);
+    }
 
     const desc = document.createElement('p');
     desc.className = 'desc';
     desc.textContent = place.desc;
 
-    card.append(title, kind, desc);
+    card.append(title, badges, desc);
 
     if (isHttpUrl(place.source)) {
       const link = document.createElement('a');
@@ -41,20 +56,37 @@
     return card;
   }
 
-  function showRegion(region) {
+  function render() {
     regionsEl.querySelectorAll('button').forEach(function (btn) {
-      btn.setAttribute('aria-pressed', String(btn.dataset.region === region));
+      btn.setAttribute('aria-pressed', String(btn.dataset.region === selectedRegion));
     });
-
-    const places = data.places.filter(function (p) { return p.region === region; });
+    indoorBtn.setAttribute('aria-pressed', String(indoorOnly));
     cardsEl.replaceChildren();
 
-    if (places.length === 0) {
-      statusEl.textContent = region + ' 장소는 아직 준비 중이에요.';
+    if (selectedRegion === null) {
+      statusEl.textContent = indoorOnly
+        ? '지역을 고르면 실내에서 갈 만한 곳만 보여 드려요.'
+        : '지역을 골라 보세요.';
       return;
     }
-    statusEl.textContent = region + ' · 갈 만한 곳 ' + places.length + '곳';
-    places.forEach(function (p) { cardsEl.append(makeCard(p)); });
+
+    const all = data.places.filter(function (p) { return p.region === selectedRegion; });
+    if (all.length === 0) {
+      statusEl.textContent = selectedRegion + ' 장소는 아직 준비 중이에요.';
+      return;
+    }
+
+    const shown = indoorOnly ? all.filter(function (p) { return p.indoor === true; }) : all;
+    if (shown.length === 0) {
+      statusEl.textContent =
+        selectedRegion + '에는 실내에서 갈 만한 곳이 아직 없어요. 버튼을 끄면 전체를 볼 수 있어요.';
+      return;
+    }
+
+    statusEl.textContent = indoorOnly
+      ? selectedRegion + ' · 실내 장소 ' + shown.length + '곳'
+      : selectedRegion + ' · 갈 만한 곳 ' + shown.length + '곳';
+    shown.forEach(function (p) { cardsEl.append(makeCard(p)); });
   }
 
   function renderRegions() {
@@ -65,10 +97,18 @@
       btn.dataset.region = region;
       btn.setAttribute('aria-pressed', 'false');
       btn.textContent = region;
-      btn.addEventListener('click', function () { showRegion(region); });
+      btn.addEventListener('click', function () {
+        selectedRegion = region;
+        render();
+      });
       regionsEl.append(btn);
     });
   }
+
+  indoorBtn.addEventListener('click', function () {
+    indoorOnly = !indoorOnly;
+    render();
+  });
 
   fetch('data/places.json')
     .then(function (res) {
