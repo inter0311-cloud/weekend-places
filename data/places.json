@@ -4,6 +4,7 @@
     "부산",
     "강릉",
     "경기도",
+    "안양",
     "제주도"
   ],
   "places": [
@@ -181,6 +182,48 @@
       "desc": "명성산 아래 수변 산책로 호수",
       "kind": "호수",
       "source": "https://ggtour.or.kr/recommend-travel/story/fc6974b2-930d-11ee-88c8-0242ac120002"
+    },
+    {
+      "region": "안양",
+      "name": "안양예술공원",
+      "desc": "계곡 따라 예술 작품이 이어지는 공원",
+      "kind": "공원",
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=1813ac6b-06e7-49c1-9092-b7c0ad1712a2"
+    },
+    {
+      "region": "안양",
+      "name": "안양박물관",
+      "desc": "선사부터 근현대까지 안양의 역사",
+      "kind": "박물관",
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=8d09a018-e34b-4e16-84ee-498b9d50ab46"
+    },
+    {
+      "region": "안양",
+      "name": "김중업건축박물관",
+      "desc": "옛 공장을 고쳐 만든 건축 박물관",
+      "kind": "박물관",
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=f30df9de-5d0f-4682-ad3b-598f27347e2c"
+    },
+    {
+      "region": "안양",
+      "name": "병목안시민공원",
+      "desc": "수리산 자락에 안긴 시민 쉼터",
+      "kind": "공원",
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=2a0c9c0f-0108-44be-b9bc-ac10bc6a68e8"
+    },
+    {
+      "region": "안양",
+      "name": "안양사",
+      "desc": "왕건 이야기가 깃든 도심 속 사찰",
+      "kind": "사찰",
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=190e8fd1-5b96-4f28-a05a-2a63c5464890"
+    },
+    {
+      "region": "안양",
+      "name": "관악산둘레길",
+      "desc": "관악산 자락을 도는 산책길",
+      "kind": "산길",
+      "source": "https://www.anyang.go.kr/main/contents.do?key=1496"
     }
   ]
 }
