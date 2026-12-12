@@ -129,6 +129,7 @@ main {
 }
 
 .cards {
+  --card-pad: 18px;
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
   gap: 16px;
@@ -139,11 +140,37 @@ main {
   border: 1px solid var(--border);
   border-top: 4px solid var(--blue);
   border-radius: 12px;
-  padding: 18px;
+  padding: var(--card-pad);
   display: flex;
   flex-direction: column;
   gap: 8px;
   box-shadow: 0 2px 8px rgba(31, 111, 235, 0.08);
+}
+
+.photo {
+  margin: calc(var(--card-pad) * -1) calc(var(--card-pad) * -1) 6px;
+  background: #eef0f3;
+  border-radius: 8px 8px 0 0;
+  overflow: hidden;
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.photo-missing img {
+  object-fit: contain;
+}
+
+.photo figcaption {
+  font-size: 0.78rem;
+  color: #4b5563;
+  padding: 4px var(--card-pad);
+  background: #fff;
+  border-bottom: 1px solid var(--border);
 }
 
 .card h2 {

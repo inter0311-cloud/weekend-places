@@ -17,9 +17,55 @@
     }
   }
 
+  const PLACEHOLDER = 'assets/placeholder.svg';
+
+  // 사진 주소는 https 주소나 저장소 안의 assets/ 경로만 허용 (그 밖의 값은 사진 없음으로 처리)
+  function safeImageSrc(src) {
+    if (typeof src !== 'string' || src.trim() === '') return null;
+    const value = src.trim();
+    if (/^https:\/\//i.test(value)) return isHttpUrl(value) ? value : null;
+    if (/^assets\/[^?#]+$/.test(value) && value.indexOf('..') === -1) return value;
+    return null;
+  }
+
+  function makePhoto(place) {
+    const src = safeImageSrc(place.image);
+    if (src === null) return null;
+
+    const figure = document.createElement('figure');
+    figure.className = 'photo';
+
+    const img = document.createElement('img');
+    img.alt = place.name + ' 사진';
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    img.addEventListener('error', function () {
+      // 사진이 열리지 않으면 임시 그림으로 바꾸고, 그 그림마저 안 열리면 사진 칸을 없앤다
+      if (img.getAttribute('src') !== PLACEHOLDER) {
+        img.src = PLACEHOLDER;
+        img.alt = place.name + ' 사진 준비 중';
+        figure.classList.add('photo-missing');
+      } else {
+        figure.remove();
+      }
+    });
+    img.src = src;
+    figure.append(img);
+
+    if (typeof place.image_credit === 'string' && place.image_credit.trim() !== '') {
+      const caption = document.createElement('figcaption');
+      caption.textContent = '사진: ' + place.image_credit.trim();
+      figure.append(caption);
+    }
+    return figure;
+  }
+
   function makeCard(place) {
     const card = document.createElement('article');
     card.className = 'card';
+
+    const photo = makePhoto(place);
+    if (photo !== null) card.append(photo);
 
     const title = document.createElement('h2');
     title.textContent = place.name;
