@@ -1,0 +1,122 @@
+{
+  "regions": [
+    "서울",
+    "부산",
+    "강릉",
+    "제주도"
+  ],
+  "places": [
+    {
+      "region": "서울",
+      "name": "경복궁",
+      "desc": "조선의 법궁, 정문은 광화문",
+      "kind": "궁궐",
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=443caffd-74a6-4713-ba02-4b5520ef7e62"
+    },
+    {
+      "region": "서울",
+      "name": "창덕궁",
+      "desc": "유네스코 세계유산에 오른 궁궐",
+      "kind": "궁궐",
+      "source": "https://www.heritage.go.kr/heri/html/HtmlPage.do?pg=%2Fpalaces%2FpalacesCdgInfo.jsp"
+    },
+    {
+      "region": "서울",
+      "name": "북촌한옥마을",
+      "desc": "경복궁과 창덕궁 사이의 한옥 동네",
+      "kind": "마을",
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=8d9eae22-bfca-4126-b761-cab190c69ad7"
+    },
+    {
+      "region": "서울",
+      "name": "남산",
+      "desc": "정상의 서울타워에서 시내를 조망",
+      "kind": "산",
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=4c181f9a-925f-4ebb-8b10-0afa674645ad"
+    },
+    {
+      "region": "서울",
+      "name": "국립중앙박물관",
+      "desc": "선사부터 현대까지 담은 대표 박물관",
+      "kind": "박물관",
+      "source": "https://www.museum.go.kr/MUSEUM/contents/M0101000000.do"
+    },
+    {
+      "region": "서울",
+      "name": "북한산",
+      "desc": "도심 속에 자리한 국립공원 명산",
+      "kind": "산",
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=a4fe25a7-d634-43b6-832a-81836064e450"
+    },
+    {
+      "region": "부산",
+      "name": "해운대해수욕장",
+      "desc": "부산을 대표하는 긴 모래 해변",
+      "kind": "바다",
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=eb42827a-ef17-4572-a76c-e98ae9d4746e"
+    },
+    {
+      "region": "부산",
+      "name": "태종대",
+      "desc": "기암절벽과 해송숲의 영도 해안",
+      "kind": "해안",
+      "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=729fae7d-4312-40ad-9f5d-e470149e0026"
+    },
+    {
+      "region": "부산",
+      "name": "감천문화마을",
+      "desc": "산비탈 계단식 골목의 예술 마을",
+      "kind": "마을",
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=d76a04f9-5f00-40b7-92f2-49f3639a508e"
+    },
+    {
+      "region": "부산",
+      "name": "해동용궁사",
+      "desc": "바다를 품은 기장의 해안 사찰",
+      "kind": "사찰",
+      "source": "https://www.visitbusan.net/index.do?uc_seq=261&lang_cd=ko&menuCd=DOM_000000201001001000"
+    },
+    {
+      "region": "부산",
+      "name": "금정산",
+      "desc": "금정산성과 범어사를 품은 산",
+      "kind": "산",
+      "source": "https://www.visitbusan.net/index.do?menuCd=DOM_000000202002001000&uc_seq=396&lang_cd=ko"
+    },
+    {
+      "region": "강릉",
+      "name": "경포대",
+      "desc": "경포호를 내려다보는 누각",
+      "kind": "누각",
+      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S01/sub02_02_01/view.do?cid=255"
+    },
+    {
+      "region": "강릉",
+      "name": "정동진",
+      "desc": "해돋이로 이름난 동해 바닷가",
+      "kind": "바다",
+      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S01/sub02_02_01/view.do?cid=1041"
+    },
+    {
+      "region": "강릉",
+      "name": "안목해변",
+      "desc": "커피거리가 이어지는 동해 해변",
+      "kind": "바다",
+      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S01/sub02_02_01/view.do?cid=967"
+    },
+    {
+      "region": "강릉",
+      "name": "오죽헌",
+      "desc": "율곡 이이와 신사임당의 고택",
+      "kind": "고택",
+      "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=04d56d2d-698c-4695-8978-1d27f99e3a56"
+    },
+    {
+      "region": "강릉",
+      "name": "대관령 옛길",
+      "desc": "대관령을 넘던 옛 고갯길",
+      "kind": "산길",
+      "source": "https://www.gn.go.kr/tour/prog/lod/Sights/S01/sub02_02_01/view.do?cid=541"
+    }
+  ]
+}
